@@ -1,0 +1,81 @@
+
+﻿
+
+document.getElementById("mainImg");
+<img src=​"assets/​spiderman_img.png" id=​"mainImg">​
+let imgObj=document.getElementById("mainImg");
+undefined
+imgObj
+<img src=​"assets/​spiderman_img.png" id=​"mainImg">​
+console.dir(imgObj);
+VM347:1 img#mainImg
+undefined
+imgObj.src
+'http://127.0.0.1:5500/JS_Part-9/assets/spiderman_img.png'
+imgObg.tagName
+VM449:1 Uncaught ReferenceError: imgObg is not defined
+    at <anonymous>:1:1
+(anonymous) @ VM449:1
+imgObj.tagName
+'IMG'
+imgObj="assets/creation_1.png";
+'assets/creation_1.png'
+imgObj
+'assets/creation_1.png'
+let imgObj=document.getElementById("mainImg");
+undefined
+imgObj
+<img src=​"assets/​spiderman_img.png" id=​"mainImg">​
+imgObj.src="assets/creation_1.png";
+'assets/creation_1.png'
+
+document.getElementById("description");
+<p id=​"description">​…​</p>​
+console.dir(document.getElementById("description"));
+VM1062:1 p#description
+undefined
+
+document.getElementsByTagName("p");
+HTMLCollection(2) [p, p#description, description: p#description]
+document.getElementsByTagName("p")[1].innerText="abc";
+'abc'
+
+
+let para=document.querySelector("p");
+undefined
+console.dir(para);
+VM1003:1 p
+undefined
+para.innerText="abc";
+'abc'
+para.innerHtml="Hello my name is <b> Jojo <b>;
+VM1236:1 Uncaught SyntaxError: Invalid or unexpected token
+para.innerHtml="Hello my name is <b> Jojo <b>;
+VM1246:1 Uncaught SyntaxError: Invalid or unexpected token
+ara.innerHTML="Hello my name is <b> Jojo <b>;
+VM1256:1 Uncaught SyntaxError: Invalid or unexpected token
+ara.innerHtml="Hello my name is <b> Jojo <b>;
+VM1260:1 Uncaught SyntaxError: Invalid or unexpected token
+
+
+let img = document.querySelector("img");
+undefined
+img
+<img src=​"assets/​spiderman_img.png" id=​"mainImg">​
+img.getAttribute("id");
+'mainImg'
+img.setAttribute("id","spiderman");
+undefined
+img.getAttribute("id");
+'spiderman'
+img.setAttribute("src","assets/creation_3.jpeg");
+undefined
+img.getAttribute("class');
+VM562:1 Uncaught SyntaxError: Invalid or unexpected token
+img.getAttribute("class");
+null
+img.setAttribute("class","images");
+
+undefined
+img.getAttribute("class");
+'images'
